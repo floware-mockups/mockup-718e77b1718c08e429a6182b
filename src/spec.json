@@ -1,0 +1,293 @@
+{
+  "title": "Monitoraggio dei consumi energetici",
+  "description": "Controllo mensile dei consumi degli edifici pubblici, con confronto tra strutture e andamento nel tempo.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "panoramica-consumi",
+      "title": "Panoramica mensile",
+      "description": "Indicatori e dati per seguire i consumi energetici e individuare variazioni tra gli edifici.",
+      "metrics": [
+        {
+          "label": "Consumo del mese",
+          "value": "18.420 kWh"
+        },
+        {
+          "label": "Variazione mensile",
+          "value": "-4,8%"
+        },
+        {
+          "label": "Edifici monitorati",
+          "value": "8"
+        },
+        {
+          "label": "Edifici in calo",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Mese",
+        "Consumo",
+        "Variazione",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "01/04/2025",
+          "2.840 kWh",
+          "-6,2%",
+          "In calo"
+        ],
+        [
+          "Scuola Vela",
+          "01/04/2025",
+          "3.160 kWh",
+          "-2,1%",
+          "In calo"
+        ],
+        [
+          "Biblioteca Nubi",
+          "01/04/2025",
+          "1.420 kWh",
+          "+1,4%",
+          "In aumento"
+        ],
+        [
+          "Centro Arco",
+          "01/04/2025",
+          "2.230 kWh",
+          "-5,7%",
+          "In calo"
+        ],
+        [
+          "Palestra Riva",
+          "01/04/2025",
+          "2.610 kWh",
+          "+3,2%",
+          "In aumento"
+        ],
+        [
+          "Archivio Seta",
+          "01/04/2025",
+          "1.180 kWh",
+          "-4,0%",
+          "In calo"
+        ],
+        [
+          "Mercato Brina",
+          "01/04/2025",
+          "2.970 kWh",
+          "-7,1%",
+          "In calo"
+        ],
+        [
+          "Sala Cobalto",
+          "01/04/2025",
+          "2.010 kWh",
+          "-3,3%",
+          "In calo"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Mese",
+        "Consumo",
+        "Variazione",
+        "Esito"
+      ]
+    },
+    {
+      "id": "andamento-mensile",
+      "title": "Andamento mensile",
+      "description": "Serie mensili dei consumi, utile per osservare la tendenza complessiva e confrontare i periodi.",
+      "metrics": [
+        {
+          "label": "Consumo periodo",
+          "value": "105.670 kWh"
+        },
+        {
+          "label": "Media mensile",
+          "value": "17.612 kWh"
+        },
+        {
+          "label": "Mese minimo",
+          "value": "Febbraio"
+        },
+        {
+          "label": "Mesi in calo",
+          "value": "4 su 6"
+        }
+      ],
+      "columns": [
+        "Mese",
+        "Consumo totale",
+        "Variazione",
+        "Edifici in calo",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Novembre 2024",
+          "19.860 kWh",
+          "+2,8%",
+          "3",
+          "In aumento"
+        ],
+        [
+          "Dicembre 2024",
+          "18.920 kWh",
+          "-4,7%",
+          "5",
+          "In calo"
+        ],
+        [
+          "Gennaio 2025",
+          "20.140 kWh",
+          "+6,4%",
+          "2",
+          "In aumento"
+        ],
+        [
+          "Febbraio 2025",
+          "15.980 kWh",
+          "-20,6%",
+          "7",
+          "In calo"
+        ],
+        [
+          "Marzo 2025",
+          "12.350 kWh",
+          "-22,7%",
+          "6",
+          "In calo"
+        ],
+        [
+          "Aprile 2025",
+          "18.420 kWh",
+          "+49,1%",
+          "5",
+          "In aumento"
+        ],
+        [
+          "Maggio 2025",
+          "17.260 kWh",
+          "-6,3%",
+          "6",
+          "In calo"
+        ],
+        [
+          "Giugno 2025",
+          "16.740 kWh",
+          "-3,0%",
+          "5",
+          "In calo"
+        ]
+      ],
+      "form": [
+        "Mese",
+        "Consumo totale",
+        "Variazione",
+        "Edifici in calo",
+        "Esito"
+      ]
+    },
+    {
+      "id": "dettaglio-edifici",
+      "title": "Dettaglio edifici",
+      "description": "Consumi per struttura e categoria d'uso, per identificare gli edifici con maggior fabbisogno.",
+      "metrics": [
+        {
+          "label": "Consumo medio",
+          "value": "2.303 kWh"
+        },
+        {
+          "label": "Valore massimo",
+          "value": "3.160 kWh"
+        },
+        {
+          "label": "Valore minimo",
+          "value": "1.180 kWh"
+        },
+        {
+          "label": "Strutture sotto media",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Consumo mensile",
+        "Consumo precedente",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "2.840 kWh",
+          "3.028 kWh",
+          "In calo"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "3.160 kWh",
+          "3.228 kWh",
+          "In calo"
+        ],
+        [
+          "Biblioteca Nubi",
+          "Cultura",
+          "1.420 kWh",
+          "1.400 kWh",
+          "In aumento"
+        ],
+        [
+          "Centro Arco",
+          "Servizi",
+          "2.230 kWh",
+          "2.365 kWh",
+          "In calo"
+        ],
+        [
+          "Palestra Riva",
+          "Sport",
+          "2.610 kWh",
+          "2.529 kWh",
+          "In aumento"
+        ],
+        [
+          "Archivio Seta",
+          "Uffici",
+          "1.180 kWh",
+          "1.229 kWh",
+          "In calo"
+        ],
+        [
+          "Mercato Brina",
+          "Servizi",
+          "2.970 kWh",
+          "3.197 kWh",
+          "In calo"
+        ],
+        [
+          "Sala Cobalto",
+          "Cultura",
+          "2.010 kWh",
+          "2.078 kWh",
+          "In calo"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Consumo mensile",
+        "Consumo precedente",
+        "Esito"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
